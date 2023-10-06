@@ -30,5 +30,13 @@ client에서 request를 보낸 후 서버에서 response를 돌려줄 수 있는
 서버와 소통하는 방식<br/>
 http request는 웹사이트에 접속하고, 서버에 정보를 보내는 방법. 우리가 요청을 하면 브라우저가 대신에 가져다줌
 `ex.저 페이지 좀 갖다 줘. 뭐 좀 갖다줘`
-- GET<br/>
 클라이언트가 GET 메소드로 request 하면 서버에서는 response를 해 줘야 함.
+- GET<br/>
+
+7. middleware<br/>
+all handler is all middleware. and this is controller<br/>
+=> all **controller** is all **middleware**<br/>
+express 환경에서 어떠한 함수가 next 를 호출한다면 이 함수는 미들웨어라는걸 의미함.<br/>
+미들웨어는 작업을 다음 함수에게 넘기는 함수임. 응답하는 함수가 아니라.<br/>
+`app.use()`는 글로벌 미들웨어를 만들 수 있게 해 줌! 어느 url에서도 작동할 수 있다!
+

@@ -16,6 +16,10 @@ presets은 바벨이 이용하는 플러그인임.
 4. nodemon<br/>
 우리가 만든 파일이 수정될 때마다 계속 감시하면서 콘솔을 새로고침 해줌<br/>
 
+5. express<br/>
+client에서 request를 보낸 후 서버에서 response를 돌려줄 수 있는데, 끝내는 로직을 써주지 않으면 response는 영원히 끝나지 않는다.<br/>
+강제로 리퀘스트를 끝낼 수 있는데 response가 가지고 있는 end()함수를 써 주면 그냥 끝내버릴 수 있다. 
+
 5. express
 서버란? 항상 켜져있는 컴퓨터임. 인터넷에 연결되어있는 컴퓨터. request와 listening을 하고있다.<br/>
 서버와 상호작용하는 모든 request를 listening하고있다. 서버는 항상 유저의 응답을 기다리고있음.<br/>
@@ -25,6 +29,6 @@ presets은 바벨이 이용하는 플러그인임.
 6. http<br/>
 서버와 소통하는 방식<br/>
 http request는 웹사이트에 접속하고, 서버에 정보를 보내는 방법. 우리가 요청을 하면 브라우저가 대신에 가져다줌
-> ex.저 페이지 좀 갖다 줘. 뭐 좀 갖다줘
-<br/>GET<br/>
+`ex.저 페이지 좀 갖다 줘. 뭐 좀 갖다줘`
+- GET<br/>
 클라이언트가 GET 메소드로 request 하면 서버에서는 response를 해 줘야 함.

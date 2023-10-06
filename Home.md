@@ -40,3 +40,18 @@ express 환경에서 어떠한 함수가 next 를 호출한다면 이 함수는 
 미들웨어는 작업을 다음 함수에게 넘기는 함수임. 응답하는 함수가 아니라.<br/>
 `app.use()`는 글로벌 미들웨어를 만들 수 있게 해 줌! 어느 url에서도 작동할 수 있다!
 
+8. router<br/>
+url을 쉽게 관리할 수 있게 해줌<br/>
+프로젝트를 만들기 전에 가장 먼저 할 일은, 데이터를 어떻게 사용할 것인가. 데이터는 어떤 종류인가<br/>
+ex. 비디오, 유저가 이 비디오를 이용할 것이므로, 유저에 대한 데이터 -> 크게 이 두가지가 우리 프로젝트의 도메인이다. <br/>
+/ -> home <br/>
+/join -> Join <br/>
+/login -> login<br/>
+/search -> search<br/>
+/users/edit -> edit user <br/>
+/users/delete -> delete user<br/>
+/videos/watch -> watch video<br/>
+/video/edit -> edit-video<br/>
+/video/comments -> comment on a video<br/>
+/video/comments/delete -> delete a comment of a video<br/>
+라우터는 이렇게, 작업중인 주제를 기반으로 url을 그룹화해줌

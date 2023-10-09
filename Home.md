@@ -54,4 +54,4 @@ ex. 비디오, 유저가 이 비디오를 이용할 것이므로, 유저에 대�
 /video/edit -> edit-video<br/>
 /video/comments -> comment on a video<br/>
 /video/comments/delete -> delete a comment of a video<br/>
-라우터는 이렇게, 작업중인 주제를 기반으로 url을 그룹화해줌
+라우터는 이렇게, 작업중인 주제를 기반으로 url을 그룹화해줌. 라우터는 URL을 그룹화해줌.

@@ -48,10 +48,15 @@ ex. 비디오, 유저가 이 비디오를 이용할 것이므로, 유저에 대�
 /join -> Join <br/>
 /login -> login<br/>
 /search -> search<br/>
-/users/edit -> edit user <br/>
-/users/delete -> delete user<br/>
-/videos/watch -> watch video<br/>
-/video/edit -> edit-video<br/>
-/video/comments -> comment on a video<br/>
-/video/comments/delete -> delete a comment of a video<br/>
+
+/users/:id -> see user's profile <br/>
+/users/logout -> log out<br/>
+/users/edit -> edit my profile <br/>
+/users/delete -> delete mu ptofile<br/>
+
+/videos/:id -> see video<br/>
+/video/:id/edit -> edit video(only writer)<br/>
+/video/:id/delete -> delete video(only writer)<br/>
+/videos/upload -> upload video<br/>
+
 라우터는 이렇게, 작업중인 주제를 기반으로 url을 그룹화해줌. 라우터는 URL을 그룹화해줌.

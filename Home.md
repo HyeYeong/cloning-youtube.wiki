@@ -86,9 +86,11 @@ mongoose: nodejs와 mongoDB와의 다리가 되어줄 녀석. 자바스크립트
 설치하고, mongosh
 
 데이터를 추가해준 후에, 터미널에서 mongosh로 실행.
-`show dbs`
-`use {dataBaseName}`
-`show collections`
+```
+show dbs
+use {dataBaseName}
+show collections
+```
 
 12. model이란? 
 mongoose에게 우리의 데이터가 어떻게 생겼는지 알려줄 필요가 있음. mongoose가 우리를 제대로 도와주게끔 하기 위해서 데이터의 타입을 지정해줘야함 

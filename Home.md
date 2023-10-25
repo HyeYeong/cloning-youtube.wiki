@@ -92,6 +92,9 @@ use {dataBaseName}
 show collections
 ```
 
+collection? <br/>
+document들의 묶음임.
+
 12. model이란? 
 mongoose에게 우리의 데이터가 어떻게 생겼는지 알려줄 필요가 있음. mongoose가 우리를 제대로 도와주게끔 하기 위해서 데이터의 타입을 지정해줘야함 
 데이터의 타입이 모델임
@@ -108,4 +111,7 @@ callback은 자바스크립트에서 기다림을 표현하는 하나의 방법�
 await를 적으면 find는 더이상 내가 callback을 필요로 하지 않는다는 걸 알게 된다. <br/>
 await가 붙어있으면, 아 자바스크립트가 뭔가를 기다리고 있구나. 라고 생각하면 됨.<br/>
 promise에서는 에러의 표시를 위해서, try catch문을 이용한다.<br/>
-
+<br/>
+tips! form minLength, maxLength
+minLength, maxLength는 프론트, 백엔드 둘 다 설정해줘야 한다. 이유는 프론트쪽에다가만 설장을 해 주면, 개발자 툴에서 input속성 속의 글자 제한을 없애고 데이터에 침입할 수 있게 된다. 반대로 백엔드에만 설정해주면 유저는 영문을 모른 채 폼이 전송되지 않는 상태를 겪게 된다.
+<br/><br/>

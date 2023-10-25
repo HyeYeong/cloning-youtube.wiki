@@ -92,6 +92,12 @@ use {dataBaseName}
 show collections
 ```
 
+```
+// db 지우는 법
+db.videos.find()
+db.videos.remove({})
+```
+
 collection? <br/>
 document들의 묶음임.
 
@@ -115,3 +121,8 @@ promise에서는 에러의 표시를 위해서, try catch문을 이용한다.<br
 tips! form minLength, maxLength
 minLength, maxLength는 프론트, 백엔드 둘 다 설정해줘야 한다. 이유는 프론트쪽에다가만 설장을 해 주면, 개발자 툴에서 input속성 속의 글자 제한을 없애고 데이터에 침입할 수 있게 된다. 반대로 백엔드에만 설정해주면 유저는 영문을 모른 채 폼이 전송되지 않는 상태를 겪게 된다.
 <br/><br/>
+
+14. mongoose의 middleware<br/>
+documents에 무슨 일이 생기기 전이나 후에 middleware를 적용할 수 있다. (데이터를 save하기 전에 이것저것 원하는대로 가공이 필요할 때)<br/>
+주의할 점은, 스키마가 생기기 전에 먼저 미들웨어를 만들어야 한다는 점이다. <br/>
+mongoose의 middleware 는 this를 사용할 수 있는데, 이 this는 해당 document를 가리킨다.<br/>

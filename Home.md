@@ -85,6 +85,25 @@ mongoose: nodejs와 mongoDB와의 다리가 되어줄 녀석. 자바스크립트
 
 설치하고, mongosh
 
+데이터를 추가해준 후에, 터미널에서 mongosh로 실행.
+`show dbs`
+`use {dataBaseName}`
+`show collections`
+
 12. model이란? 
 mongoose에게 우리의 데이터가 어떻게 생겼는지 알려줄 필요가 있음. mongoose가 우리를 제대로 도와주게끔 하기 위해서 데이터의 타입을 지정해줘야함 
 데이터의 타입이 모델임
+
+13. callback, promise
+callback은 자바스크립트에서 기다림을 표현하는 하나의 방법이다.<br/>
+둘 다, 내게 무언가 발생한 다음(then), 어떤 것을 한다. 어떤 것들은 실행과 동시에 적용되지 않을 수도 있다. 잠시 기다림이 있은 후에 실행해야 할 수도 있다는 것.<br/>
+이 때를 위해서 사용하는게 callback, promise 이다<br/>
+
+- callback의 장점은, 에러들을 바로 볼 수 있다는 것. 추가적인 코드 없이 에러들을 바로 불러올 수 있다. <br/>
+하지만, callback은... function안에 function을 적어야 되고, 가독성이 떨어지게 된다. <br/>
+
+- Promise
+await를 적으면 find는 더이상 내가 callback을 필요로 하지 않는다는 걸 알게 된다. <br/>
+await가 붙어있으면, 아 자바스크립트가 뭔가를 기다리고 있구나. 라고 생각하면 됨.<br/>
+promise에서는 에러의 표시를 위해서, try catch문을 이용한다.<br/>
+

@@ -20,27 +20,27 @@ presets은 바벨이 이용하는 플러그인임.
 client에서 request를 보낸 후 서버에서 response를 돌려줄 수 있는데, 끝내는 로직을 써주지 않으면 response는 영원히 끝나지 않는다.<br/>
 강제로 리퀘스트를 끝낼 수 있는데 response가 가지고 있는 end()함수를 써 주면 그냥 끝내버릴 수 있다. 
 
-5. express
+6. express
 서버란? 항상 켜져있는 컴퓨터임. 인터넷에 연결되어있는 컴퓨터. request와 listening을 하고있다.<br/>
 서버와 상호작용하는 모든 request를 listening하고있다. 서버는 항상 유저의 응답을 기다리고있음.<br/>
 포트는 컴퓨터 안에 여러개가 있는데, 문이나 창문같은거임. 보통 높은 숫자의 포트들은 비어있음<br/>
 `app.listen(4000, handleListening)`
 
-6. http<br/>
+7. http<br/>
 서버와 소통하는 방식<br/>
 http request는 웹사이트에 접속하고, 서버에 정보를 보내는 방법. 우리가 요청을 하면 브라우저가 대신에 가져다줌
 `ex.저 페이지 좀 갖다 줘. 뭐 좀 갖다줘`
 클라이언트가 GET 메소드로 request 하면 서버에서는 response를 해 줘야 함.
 - GET<br/>
 
-7. middleware<br/>
+8. middleware<br/>
 all handler is all middleware. and this is controller<br/>
 => all **controller** is all **middleware**<br/>
 express 환경에서 어떠한 함수가 next 를 호출한다면 이 함수는 미들웨어라는걸 의미함.<br/>
 미들웨어는 작업을 다음 함수에게 넘기는 함수임. 응답하는 함수가 아니라.<br/>
 `app.use()`는 글로벌 미들웨어를 만들 수 있게 해 줌! 어느 url에서도 작동할 수 있다!
 
-8. router<br/>
+9. router<br/>
 url을 쉽게 관리할 수 있게 해줌<br/>
 프로젝트를 만들기 전에 가장 먼저 할 일은, 데이터를 어떻게 사용할 것인가. 데이터는 어떤 종류인가<br/>
 ex. 비디오, 유저가 이 비디오를 이용할 것이므로, 유저에 대한 데이터 -> 크게 이 두가지가 우리 프로젝트의 도메인이다. <br/>
@@ -60,3 +60,27 @@ ex. 비디오, 유저가 이 비디오를 이용할 것이므로, 유저에 대�
 /videos/upload -> upload video<br/>
 
 라우터는 이렇게, 작업중인 주제를 기반으로 url을 그룹화해줌. 라우터는 URL을 그룹화해줌.
+
+10. GET & POST <br/>
+기본적으로 method는 GET임<br/>
+GET과 함께<br/>
+action="{URL}"을 하면 그 경로로 이동하면서 form속의 값을 파라미터를 통해 전달함.<br/>
+예시로는, 검색창에 어떤 값을 넣고 검색하여 이동하는것이 있음<br/>
+url의 파라미터로 이 값이 함께 나오게 됨. /example?title=first+movies 처럼<br/><br/>
+
+POST는 url상의 파라미터는 보이지 않게 된다.<br/>
+프론트 쪽에서 method="post"를 해준다고 끝이 아니고, 서버쪽에서 똑같이 POST로 받는 방법을 작성해줘야 한다.<br/>
+
+11. mongoDB<br/>
+mongoose를 통해서, 자바스크립트에서 mongoDB와 상호작용 할 수 있다.<br/>
+많은 기업에서 사용중<br/>
+<br/>
+일반적으로 데이터베이스는 sql-based인데, mongoDB는 document-based이다.<br/>
+sql-based는 행과 열로 이루어짐.<br/>
+<br/><br/>
+document-based 는 object로 생각함. json-like-document -> javascript를 이용해서 데이터를 읽고 수정하고 저장하기 쉬움.
+<br/>
+mongoose: nodejs와 mongoDB와의 다리가 되어줄 녀석. 자바스크립트로 적으면 mongoose가 mongoDB가 그 내용을 전달해줌<br/>
+사용하기 전에 mongoDB가 잘 설치되어있는지 확인해주어야 함. `mongod`
+
+설치하고, mongosh

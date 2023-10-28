@@ -89,7 +89,21 @@ mongoose: nodejs와 mongoDB와의 다리가 되어줄 녀석. 자바스크립트
 ```
 show dbs
 use {dataBaseName}
+// use wetube
 show collections
+// db.users.find()
+// ↓↓↓ result example ↓↓↓
+// [
+//   {
+//     _id: ObjectId("653b1217fc4f93bbd056edef"),
+//     email: 'he@he',
+//     username: 'he',
+//     password: 'hehe',
+//     name: 'he',
+//     location: 'hehe',
+//     __v: 0
+//   },
+// ]
 ```
 
 ```
